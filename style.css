@@ -1,0 +1,411 @@
+*,*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: "Girloy";
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    font-family: "Girloy_Bolder";
+    font-size: 48px;
+    width: 636px;
+    height: 201px;
+}
+header{
+    height: 1000px;
+    width: 100%;
+    background-image: url(assets/header_pic.png);
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+header a{
+    font-style: none;
+    color: white;
+    text-decoration: none;
+}
+.menu{
+    font-size: 14px;
+    height: 106px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo{
+    height: 46px;
+    width: 153px;
+}
+.header_icons{
+    width: 96px;
+    height: 36px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.icons{
+    height: 36px;
+    width: 36px;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 742px;
+}
+.create_line{
+    height: 1px;
+    background-color: white;
+}
+.header_bottom{
+    margin-left: 10vw;
+}
+.play_header{
+    height: 80px;
+    width: 268px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.play_header img{
+    height: 80px;
+    width: 80px;
+}
+.play_header p{
+    width: 170px;
+    font-size: 18px;
+
+}
+
+.header_cards ul{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.card{
+    background-color: #8D86C9;
+    height: 10vw;
+    width: 18vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.card_text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.card_text h3{
+    font-size: 22px;
+}
+.card_text h5{
+    font-size: 16px;
+}
+.card img{
+    height: 22px;
+    width: 22px;
+    display: flex;
+}
+.card img{
+    display: flex;
+    align-self:center;
+    margin-top: 45px;
+}
+
+
+
+.advantages{
+    margin-top: 150px;
+    width: 80vw;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: white;
+    font-size: 27px;
+
+}
+.card_adv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}                                                                
+.card_adv p{
+    margin-bottom: 30px;
+}
+.adv_1{
+    background-image: url(assets/sec1_1.png);
+    width: 376px;
+    height: 450px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-family: "Girloy_Bolder";
+}
+.adv_2{
+    background-image: url(assets/sec1_2.png);
+    width: 376px;
+    height: 450px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-family: "Girloy_Bolder";
+}
+.adv_3{
+    background-image: url(assets/sec1_3.png);
+    width: 376px;
+    height: 450px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-family: "Girloy_Bolder";
+}
+.about{
+    margin: 150px;
+    height: 654px;
+    width: 65%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: linear-gradient(to left, #F7ECE1 60%, white 40%);
+    line-height: 19.6px;
+}
+.about img{
+    width: 526px;
+    height: 514px;
+}
+.about_text{
+    margin-left: 20px;
+    height: 85%;
+    width: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 14px;
+}
+.about_text h4{
+    font-size: 36px;
+}
+.about_text h5 {
+    font-size: 21px;
+}
+.about_text li{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.about_text li div{
+    min-height: 8px;
+    min-width: 8px;
+    background-color: #8D86C9;
+}
+.about_text li p{
+    margin-left: 10px;
+}
+.trainers{
+    width: 80vw;
+    height: 523px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.trainers ul{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.trainers ul img{
+    height: 240px;
+    width: 166px;
+}
+.trainers li{
+    height: 1005;
+    width: 196px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.trainers ul p{
+    font-size: 14px;
+    color:#333333
+}
+.trainers h6{
+    font-size: 21px;
+    color:#333333;
+}
+.topic_main{
+    width: 100%;
+    height: 45px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.topic_icons{
+    height: 45px;
+    width: 105px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.topic_icons div{
+    height: 45px;
+    width: 45px;
+    background-color: #8D86C9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.topic_icons img{
+    height: 31px;
+    width: 31px;
+}
+.trainers ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.sect{
+    height: 455px;
+    width: 80vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 200px;
+    margin-top: 150px;
+
+}
+.price{
+    width: 526px;
+    height: 455px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-right: 10px;
+}
+
+.topic{
+    font-size: 36px;
+    color: #333333;
+}
+.price ul{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.price li{
+    width: 100%;
+    height: 60px;
+    background-color: #8D86C9;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 21px;
+}
+.price img{
+    height: 30px;
+    width: 30px;
+    margin-right: 20px;
+}
+.price p{
+    margin-left: 20px;
+}
+.services{
+    height: 455px;
+    width: 636px;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cafe {
+    width: 100%;
+    height: 330px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cafe_pic {
+    height: 270px;
+    width: 586px;
+    background-image: url(assets/cafe.png);
+    color: white;
+    font-size: 27px;
+    display: flex;
+    align-items: end;
+}
+.cafe p{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+footer{
+    width: 100%;
+    height: 96px;
+    background-color: #F7ECE1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+footer p{
+    font-size: 14px;
+    color:#333333
+}
+footer a{
+    text-decoration: none;
+    color:#333333;
+    font-size: 14px;
+}
+footer ul{
+    height: 20px;
+    width: 50vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: space-between;
+}
+.footer_icons{
+    height: 36px;
+    width: 10vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.footer_icons img{
+    height: 36px;
+    width: 36px;
+}
+@font-face{
+    font-family: "Girloy";
+    src: url(Gilroy/Gilroy-Light.ttf);
+    font-style: normal;
+    font-weight: 200;
+}
+@font-face{
+    font-family: "Girloy_Bolder";
+    src: url(Gilroy/Gilroy-ExtraBold.ttf);
+    font-style: normal;
+}
